@@ -1,0 +1,16 @@
+Data types : Identifying a kind of Data.
+
+Primitive Data types :
+    - byte
+    - short
+    - int
+    - long
+    - float
+    - double
+    - char
+    - boolean
+
+Non-Primitive Data types (Reference types) :
+    - Classes
+    - String
+    - Collections

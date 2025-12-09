@@ -1,0 +1,14 @@
+JVM - Java Virtual Machine
+    - Its a platform dependent
+    - Its convert code into bytecode, the byte code is platform independent
+    - handling memory management, garbage collection.
+
+JDK - Java Development Kit
+    - Its a full software containing JDK,JRE
+    - Its contains tools like JAR building
+    - Its also a platform dependent
+
+JRE - Java Runtime Environment
+    - Its provide the environment for running the code.
+    - Its sufficient for end users running a code without compiling it.
+
